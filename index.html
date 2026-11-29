@@ -669,7 +669,7 @@ async function handleFile(file) {
 
     const total = pdf.numPages;
     ui.metaPages.textContent = total;
-    ui.pageTo.value = Math.min(total, 20);
+    ui.pageTo.value = Math.min(total, 1000);
     ui.pageTo.max = total;
     ui.pageFrom.max = total;
 
